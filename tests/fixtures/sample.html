@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es" data-ts-stub="1" data-ts-target="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>translate-selected fixture</title>
+    <style>
+      body {
+        font: 16px/1.5 system-ui, sans-serif;
+        max-width: 680px;
+        margin: 40px auto;
+        padding: 0 16px;
+      }
+      section {
+        padding: 16px;
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        margin-bottom: 16px;
+      }
+      iframe {
+        width: 100%;
+        height: 160px;
+        border: 1px solid #ddd;
+        border-radius: 8px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Translate Selected — test fixture</h1>
+
+    <section id="spanish">
+      <h2>Spanish</h2>
+      <p id="es-text">
+        Hola mundo, esto es una prueba para la extensión de traducción.
+      </p>
+    </section>
+
+    <section id="english">
+      <h2>English</h2>
+      <p id="en-text">
+        Hello world, this paragraph is already in English.
+      </p>
+    </section>
+
+    <section id="iframe-host">
+      <h2>Iframe content</h2>
+      <iframe src="/iframe.html" id="f1"></iframe>
+    </section>
+  </body>
+</html>
